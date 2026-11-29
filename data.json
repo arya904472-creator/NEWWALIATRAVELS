@@ -1,0 +1,22 @@
+{
+  "admin": {
+    "username": "newwaliatravels.com",
+    "password": "$2a$10$VVAMxJAtDP8/cOQRCzdR/.TddLY4mCT3gGvzRmVfubolYgY/RcP.W"
+  },
+  "routes": [],
+  "bookings": [],
+  "contacts": [],
+  "settings": {
+    "company_name": "Newwalia Travels",
+    "tagline": "Premium Volvo Bus Service from Dharamshala",
+    "phone": "+91-XXXXXXXXXX",
+    "email": "info@newwaliatravels.com",
+    "address": "Dharamshala, Himachal Pradesh, India",
+    "whatsapp": "+91-XXXXXXXXXX",
+    "desktop_bg": "/images/hero-desktop.webp",
+    "mobile_bg": "/images/hero-mobile.jpg"
+  },
+  "nextRouteId": 1,
+  "nextBookingId": 1,
+  "nextContactId": 1
+}
